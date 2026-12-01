@@ -1,0 +1,12 @@
+id,nome,tipo,abrangencia,descricao,fonte_id,paginas,nota
+R01,Rede feminista lésbica,rede,regional,"Formada em encontro regional anterior a Taxco em 1987, segundo Alvarez et al.",F01,549,
+R02,Rede Latino-Americana e Caribenha de Mulheres Negras,rede,regional,Articulação contra racismo e invisibilidade; presença em San Bernardo segundo Alvarez et al.,F01;F06,F01: 549; F06: 289,Sternbach et al. também descrevem formação de rede em 1990. A data de constituição formal permanece pendente de confronto com documentação própria.
+R03,Rede Latino-Americana de Saúde e Direitos Reprodutivos,rede,regional,Rede centrada em advocacy de políticas.,F01,549,
+R04,Enlace Continental de Mujeres Indígenas de las Américas (ECMIA),rede,continental,"Articulação iniciada em 1993 e formalizada em Quito em 1995, conforme memória institucional.",F01;F07,"F01: 565; F07: 48, 55",Alvarez utiliza a denominação Coordinadora Continental. Não presumir identificação feminista das integrantes.
+R05,Mujeres Creando,coletivo,Bolívia,Coletivo associado ao feminismo autônomo.,F02,37,
+R06,Las Cómplices,coletivo,México,Coletivo associado ao feminismo autônomo.,F02,37,
+R07,Agridulce,coletivo,Chile,Coletivo associado ao feminismo autônomo.,F02,37,
+R08,CONAIE,rede,Equador,Organização anfitriã do primeiro encontro continental em Quito.,F07,"48, 55",Não é uma rede exclusivamente de mulheres.
+R09,CONAMIE,rede,Equador,Organização anfitriã do primeiro encontro continental em Quito.,F07,"48, 55",
+R10,Comissão de Coordenação da Mobilização em Apoio ao Direito de Fazer Aborto,rede,regional,Comissão organizada em San Bernardo para mobilização pelo aborto legal.,F06,289,
+R11,Rede de entidades de saúde mental,rede,regional,Rede formada por cerca de 40 entidades em San Bernardo.,F06,289,Denominação descritiva; nome oficial não identificado.

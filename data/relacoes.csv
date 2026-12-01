@@ -1,0 +1,14 @@
+id,origem_id,destino_id,tipo,evidencia,fonte_id,paginas,status
+L01,R01,E05,presenca,Rede mencionada entre as articulações presentes.,F01,549,registrada
+L02,R02,E05,presenca,Rede associada ao encontro pela fonte.,F01,549,registrada
+L03,R03,E05,presenca,Rede reunida no quinto encontro.,F01,549,registrada
+L04,R04,A02,constituicao,Constituição da rede em Quito conforme a fonte.,F01;F07,"F01: 565; F07: 48, 55",registrada
+L05,A01,A02,catalisador,Mar del Plata foi um momento de articulação e reivindicação de processo próprio; a memória ECMIA registra antecedentes desde 1993.,F01;F07,"F01: 565; F07: 48, 54",registrada
+L06,A02,A03,continuidade,Primeiro e segundo encontros continentais de mulheres indígenas.,F01,565,sequencia
+L07,R05,E07,presenca,Coletivo presente em Cartagena.,F02,37,registrada
+L08,R06,E07,articulacao_autonoma,Coletivo citado no contexto da articulação autonomista.,F02,37,contextual
+L09,R07,E07,articulacao_autonoma,Coletivo citado no contexto da articulação autonomista.,F02,37,contextual
+L10,R08,A02,organizacao,Organização anfitriã do encontro.,F07,"48, 55",registrada
+L11,R09,A02,organizacao,Organização anfitriã do encontro.,F07,"48, 55",registrada
+L12,R10,E05,constituicao,Formação registrada no encontro.,F06,289,registrada
+L13,R11,E05,constituicao,Formação registrada no encontro.,F06,289,registrada
