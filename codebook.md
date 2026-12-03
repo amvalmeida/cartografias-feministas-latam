@@ -113,9 +113,9 @@ Os identificadores são únicos e as referências cruzadas devem corresponder a 
 
 O atlas *Quem integra a América Latina? Uma cartografia feminista e decolonial da integração regional desde abaixo* não representa a totalidade dos movimentos, tampouco comprova a existência de uma única rede integrada. A cobertura da pesquisa depende das fontes disponíveis. Considera-se a natureza dessas fontes — documentos contemporâneos aos acontecimentos, memórias retrospectivas e pesquisas históricas — na interpretação das evidências.
 
-A perspectiva crítica e decolonial constitui uma orientação interpretativa, mas não substitui a fundamentação documental dos acontecimentos, vínculos e produtos representados. As evidências e as respectivas referências às fontes originais devem ser conferidas pela pesquisadora antes de serem consideradas validadas.
+A perspectiva crítica e decolonial constitui uma orientação interpretativa, mas não substitui a fundamentação documental dos acontecimentos, vínculos e produtos representados. As evidências são acompanhadas de suas respectivas referências às fontes originais, permitindo a rastreabilidade dos registros e a revisão das interpretações apresentadas pela pesquisadora.
 
-Fotografias e documentos incorporados ao atlas devem apresentar crédito, procedência e condições de reprodução compatíveis com sua publicação.
+As fotografias e os documentos incorporados ao atlas são acompanhados de informações sobre autoria, procedência e condições de reprodução, considerando os créditos e as informações disponibilizadas pelos respectivos acervos.
 
 ## 8. Declaração de uso de inteligência artificial
 
