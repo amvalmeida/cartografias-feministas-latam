@@ -1,0 +1,412 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Metodologia e fontes</title><style>*{box-sizing:border-box}body{margin:0;background:#f7f3eb;color:#49394f;font:17px/1.6 Georgia,serif}header{background:#3e2d49;color:white;padding:24px max(5vw,20px) 36px}header p{color:#e5d8eb}nav{display:flex;flex-wrap:wrap;gap:18px;font:14px Arial,sans-serif;margin-bottom:30px}nav a{color:inherit}h1{font-size:clamp(34px,5vw,58px);font-weight:normal;line-height:1.12;margin:12px 0}h2,h3{line-height:1.25}main{max-width:1200px;margin:auto;padding:28px 24px 60px}a{color:#65447e}button,select{font:14px Arial;padding:9px;background:white;color:#49394f;border:1px solid #cbbdc9;border-radius:5px;cursor:pointer}button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid #c89453;outline-offset:3px}.note,.ref{font-size:14px;color:#746578;overflow-wrap:anywhere}.filters{display:flex;gap:14px;flex-wrap:wrap;align-items:end;margin:20px 0}.filters label{display:grid;gap:5px;font:13px Arial}.panel,.item{background:#fffdf8;border:1px solid #d5c9bb;border-radius:8px;padding:20px}.item{border-left:5px solid var(--accent,#8455a0);margin:12px 0}.item h3{margin:5px 0}.tag{font: bold 12px Arial;color:var(--accent,#65447e)}.split{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:20px}.canvas{overflow:auto;background:#fffdf8;border:1px solid #d5c9bb;border-radius:8px}.canvas svg{display:block;width:100%;height:auto}.canvas svg [tabindex]{cursor:pointer}.canvas svg [tabindex]:focus{outline:2px solid #8455a0}.legend{display:flex;flex-wrap:wrap;gap:12px;font:13px Arial}.dot{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px}.timeline{border-left:2px solid #d5c9bb;padding-left:20px;margin-left:12px}.year{font-size:25px;color:#65447e;margin-top:25px}.tablewrap{overflow:auto}table{border-collapse:collapse;width:100%;font-size:14px;background:#fffdf8}td,th{padding:10px;border:1px solid #d5c9bb;text-align:left;vertical-align:top}footer{padding:20px 5vw;border-top:1px solid #d5c9bb;font-size:13px}code{overflow-wrap:anywhere} @media(max-width:760px){.split{grid-template-columns:1fr}.canvas svg{min-width:450px}}</style><style id="atlas-pacote-final">
+:root{
+  --paper:#fbf7f0;
+  --paper-2:#f4ede4;
+  --hero:#b77e8e;
+  --hero-2:#b77e8e;
+  --ink:#391323;
+  --muted:#6e5a63;
+  --accent:#6d2f49;
+  --accent-soft:#aa7288;
+  --line:#ddcfc4;
+  --card:#fffdfa;
+  --shadow:0 14px 28px rgba(88,46,64,.12);
+}
+html{scroll-behavior:smooth}
+body{background:var(--paper)!important;color:var(--ink)!important;font:17px/1.65 Georgia,serif!important}
+a{color:var(--accent)!important}
+a:hover{text-decoration-thickness:2px}
+header{background:linear-gradient(180deg,var(--hero) 0%,var(--hero-2) 100%)!important;color:var(--ink)!important;padding:0!important;border-bottom:1px solid var(--line)!important}
+.nav-bleed{position:relative;z-index:5;background:var(--paper-2);border-bottom:1px solid var(--line)}
+.nav-bleed nav{max-width:1440px;margin:0 auto!important;padding:16px 24px!important;display:flex;flex-wrap:wrap;gap:12px 28px!important;font:16px/1.2 Georgia,serif!important;border:0!important}
+.nav-bleed nav a{color:var(--ink)!important;text-decoration:none!important;position:relative}
+.nav-bleed nav a:hover,.nav-bleed nav a[aria-current=page]{text-decoration:underline!important;text-underline-offset:6px;text-decoration-color:var(--accent)!important}
+.editorial-inner{max-width:1440px;margin:0 auto;padding:42px 24px 48px}
+.standard-hero{padding-top:30px;padding-bottom:36px}.standard-hero h1{font-size:clamp(30px,4vw,46px)!important}.standard-hero p{max-width:none!important;font-size:18px!important}
+header small,header .eyebrow{display:block;font:12px/1.3 Arial,sans-serif!important;letter-spacing:2.2px;text-transform:uppercase;color:var(--ink)!important;margin:0 0 10px}
+header h1{font-size:clamp(38px,5vw,64px)!important;line-height:1.02!important;font-weight:normal!important;letter-spacing:-.02em;margin:0 0 18px!important;color:var(--ink)!important;max-width:none}
+header p,header .hero p{font-size:clamp(20px,2.2vw,24px)!important;line-height:1.45!important;color:var(--ink)!important;max-width:38ch;margin:0 0 18px!important}
+header .author{font:15px/1.45 Arial,sans-serif!important;color:var(--ink)!important;margin-top:18px}
+.home-hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(340px,.95fr);gap:42px;align-items:center;min-height:350px}
+.hero-copy{position:relative;z-index:2}
+.hero-art{position:relative;isolation:isolate;min-height:340px;display:flex;align-items:center;justify-content:center}
+.hero-map{position:absolute;right:0;top:50%;transform:translateY(-50%);width:78%;height:96%;opacity:1;z-index:0;overflow:hidden;pointer-events:none}
+.hero-polaroid{position:relative;z-index:1;width:min(73%,330px);margin:0 28% 0 0;background:#fff;padding:14px 14px 58px;box-shadow:var(--shadow);transform:rotate(-2.2deg)}
+.hero-polaroid img{display:block;width:100%;height:auto;object-fit:cover}
+.hero-polaroid figcaption{position:absolute;left:16px;bottom:16px;font:12px/1.3 Arial,sans-serif;color:var(--muted)}
+.hero-credit{font:12px/1.45 Arial,sans-serif;color:var(--ink);max-width:100%;margin-top:0}
+main,main.wrap{max-width:1440px!important;margin:0 auto!important;padding:32px 24px 68px!important}
+.section{padding:42px 0!important;border-bottom:1px solid var(--line)!important}
+main .panel,main .canvas,main .matrix,main .card,main .item,table,.emptymsg{background:var(--card)!important;border-color:var(--line)!important}
+button,select{border-color:#ccb9c4!important;color:var(--ink)!important;background:#fff!important}
+button:hover{background:#f7f1f5!important}
+.map-buttons{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
+.map-buttons button{border-left:4px solid var(--event-color)!important}
+.map-buttons button[aria-pressed=true]{background:var(--event-color)!important;color:#fff!important;box-shadow:0 0 0 2px #fff,0 0 0 4px var(--event-color)}
+.map-marker[aria-pressed=true] circle{r:9;stroke:var(--ink)!important;stroke-width:2.5!important;paint-order:stroke fill}
+.legend{gap:14px 18px!important}
+.legend span{display:inline-flex;align-items:center}
+.legend .dot{margin-right:7px}
+.stats{gap:12px 14px!important;margin:26px 0 18px!important}
+.stat{background:#f3e4dc;border:1px solid var(--line);padding:14px 16px;min-width:150px;flex:1}
+.stat strong{color:var(--accent)!important;font-size:32px!important}
+.small,.note,.ref,footer{color:var(--muted)!important}
+h2{font-size:clamp(30px,4vw,48px)!important;line-height:1.12!important;font-weight:normal!important;color:var(--accent)!important}
+h3{color:var(--accent)!important}
+#memoria .archive-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:20px}
+#memoria figure{margin:0}
+#memoria figure>a{display:block;background:transparent;padding:0;box-shadow:none;transition:transform .2s ease, box-shadow .2s ease}
+#memoria figure>a:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(86,47,65,.16)}
+#memoria img{display:block;width:100%;aspect-ratio:4/3;object-fit:contain;background:transparent;border:0!important}
+#memoria figcaption{font-size:13px;line-height:1.45;color:var(--muted);margin-top:8px}
+#ficha .archive{margin-top:22px;padding-top:12px;border-top:1px solid var(--line)}
+#ficha .archive h3{font-size:18px!important;margin:0 0 8px!important}
+#ficha .archive .archive-thumbs{display:grid;grid-template-columns:repeat(auto-fill,minmax(88px,1fr));gap:10px;margin-top:12px}
+#ficha .archive figure{margin:0}
+#ficha .archive figure a{display:block;background:#fff;padding:6px;border:1px solid var(--line);border-radius:7px;box-shadow:0 2px 8px rgba(86,47,65,.08)}
+#ficha .archive img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:4px}
+#ficha .archive figcaption{display:none}
+#ficha .archive > p{font-size:13px;line-height:1.45;margin:.4rem 0}
+.zoom-tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0}
+.graph-canvas{max-height:720px!important;overflow:auto!important}
+footer{padding:24px 24px 34px!important;max-width:1440px;margin:0 auto;border-top:1px solid var(--line)}
+@media (max-width:900px){
+  .home-hero{grid-template-columns:1fr;gap:18px;min-height:0}
+  .hero-art{min-height:260px;order:-1}
+  header h1{max-width:none}
+}
+@media (max-width:760px){
+  .editorial-inner{padding:34px 20px 38px}
+  .nav-bleed nav{padding:14px 20px!important;gap:10px 16px!important}
+  main,main.wrap{padding:26px 20px 54px!important}
+  .section{padding:32px 0!important}
+  #memoria .archive-grid{grid-template-columns:1fr 1fr;gap:18px}
+}
+@media (max-width:520px){#memoria .archive-grid{grid-template-columns:1fr}}
+
+/* Ajustes finais: hierarquia editorial e cores semânticas. */
+main h2{font-size:clamp(25px,2.6vw,36px)!important}
+body.page-metodologia main{max-width:1120px!important}
+body.page-metodologia main>h1{font-size:clamp(26px,3vw,38px);line-height:1.15;margin:0 0 12px;font-weight:normal}
+body.page-metodologia main>h1+h2{font-size:clamp(19px,2vw,25px)!important;margin:0 0 30px;color:var(--muted)!important}
+body.page-metodologia main>h2{font-size:clamp(22px,2.2vw,29px)!important;margin:32px 0 16px}
+body.page-metodologia main>h3{font-size:20px;margin-top:26px}
+body.page-metodologia main li{overflow-wrap:anywhere;margin-bottom:9px}
+body.page-metodologia main{font-size:16px;line-height:1.7}
+body.page-agendas .matrix td button{background:var(--cor)!important;color:white!important;border:0!important;min-width:34px}
+body.page-agendas .matrix td button:hover{filter:brightness(.88)}
+body.page-agendas .matrix td button[aria-pressed=true]{outline:3px solid #482333;outline-offset:3px}
+body.page-agendas main .card{border-top:4px solid var(--cor)!important}
+body.page-agendas .card .tag,body.page-agendas .card .year{color:var(--cor)!important}
+body.page-desdobramentos main .item{border-left:6px solid var(--accent)!important}
+body.page-desdobramentos .item .tag,body.page-desdobramentos .item h3{color:var(--accent)!important}
+body.page-desdobramentos .item .tag{display:inline-block;padding:5px 9px;background:color-mix(in srgb,var(--accent) 11%,white);border-radius:3px}
+body.page-desdobramentos .timeline{max-width:1120px}
+.home-hero{gap:48px}.hero-polaroid{width:min(73%,370px)}
+@media(max-width:900px){.home-hero{gap:18px}}
+</style><body class="page-metodologia"><header><div class="nav-bleed"><nav aria-label="Navegação principal"><a href="index.html">Início</a><a href="mapa.html">Territórios</a><a href="redes.html">Tecendo redes</a><a href="agendas.html">Agendas</a><a href="desdobramentos.html">Desdobramentos</a><a href="metodologia.html" aria-current="page">Metodologia</a></nav></div><div class="editorial-inner standard-hero"><small>CARTOGRAFIAS FEMINISTAS · 1981–1999</small><h1>Metodologia e fontes</h1><p>Livro de códigos da pesquisa.</p><div class="author">Amanda Mello Viana Almeida · PPGRI/UNILA · 2026</div></div></header><main><h1>Quem integra a América Latina?</h1>
+<h2>Livro de códigos — Uma cartografia feminista e decolonial da integração regional desde abaixo</h2>
+<h2>1. Objetivo, objeto e seleção</h2>
+<p>O objetivo desta pesquisa é investigar como articulações feministas e de movimentos de mulheres produziram relações, espaços e práticas políticas em escala regional. Este livro de códigos explicita os critérios metodológicos utilizados na construção da cartografia. O recorte escolhido compreende a América Latina e o Caribe, de 1981 a 1999.</p>
+<p>Os oito primeiros Encontros Feministas Latino-Americanos e Caribenhos (EFLAC) constituem o eixo principal de observação, todavia, não são necessariamente a origem das demais articulações. Nesse sentido, são elegíveis encontros complementares situados no recorte do estudo, com dimensão transnacional documentada, interlocução identificável com os sujeitos, agendas ou processos do corpus e evidências rastreáveis. Essa ampliação é dirigida, não exaustiva. Preservam-se as autodenominações e não se pressupõe uma identidade feminista nas organizações e coletivos de mulheres. A delimitação dialoga com a reconstrução histórica dos encontros realizada por Sternbach et al. (1994) e Alvarez et al. (2003), sem tomar os EFLAC como origem de todas as trajetórias organizativas.</p>
+<h2>2. Eixos analíticos e unidades</h2>
+<p>Em diálogo com a perspectiva dos movimentos sociais de Zibechi (2020) e com a cartografia crítica de Risler e Ares (2013), o estudo trabalha com quatro eixos analíticos próprios:</p>
+<ul>
+<li>Sujeitos: quem integra? Redes, organizações, coletivos e grupos identificáveis.</li>
+<li>Processos: como e onde? Encontros, vínculos, autonomia e solidariedades.</li>
+<li>Agendas, diferenças e disputas: o que mobiliza os sujeitos e quais hierarquias atravessam suas relações?</li>
+<li>Produtos: o que se produz? Documentos, campanhas, redes, repertórios e espaços próprios.</li>
+</ul>
+<p>A unidade de análise é o processo de articulação regional, e as unidades de registro são acontecimentos, sujeitos, vínculos, evidências temáticas e produtos. Investigam-se as relações e práticas produzidas, sem pressupor consensos, continuidades, causalidades ou equivalências com a integração estatal. A realização de uma reunião transnacional não comprova, por si só, a produção de integração regional.</p>
+<p>A autonomia é considerada simultaneamente um código empírico específico e um conceito interpretativo transversal, entendido como princípio em disputa, e não como atributo uniforme do movimento. Essa escolha dialoga com as transformações e disputas em torno da autonomia discutidas por Alvarez et al. (2003) e Oberti, Ferreira e Kiefer (2025).</p>
+<h2>3. Regras de codificação</h2>
+<p>A classificação é exploratória, predominantemente indutiva e orientada teoricamente. Os nove códigos sintetizam questões presentes no corpus e não correspondem a uma tipologia previamente estabelecida por uma autora. A construção dos códigos parte principalmente de Sternbach et al. (1994), Alvarez et al. (2003), Oberti, Ferreira e Kiefer (2025), da memória institucional do ECMIA e CHIRAPAQ (2015) e do relato de Cortês (1999). Esses códigos são atribuídos pelo conteúdo da evidência, e não automaticamente pela identidade dos sujeitos. Essa escolha também dialoga com a crítica de Oyěwùmí (2002) à universalização de categorias feministas.</p>
+<p>É possível atribuir múltiplos códigos a uma mesma evidência, desde que cada classificação seja sustentada pelo seu conteúdo. Separam-se os registros que dizem respeito a fenômenos distintos, mantendo-se a referência à evidência comum. A quantidade de registros não corresponde à frequência histórica dos debates, assim como a ausência de registros não implica ausência histórica. Distingue-se a descrição documental da interpretação da pesquisadora.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+  <th>Código</th>
+  <th>Categoria</th>
+  <th>Incluir</th>
+  <th>Excluir</th>
+  <th>Exemplo na base (identificador, fonte e página; validação pendente)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>AUT</td>
+  <td>Autonomia</td>
+  <td>Independência política, organizativa ou financeira; dupla militância, financiamento, autodeterminação, espaços próprios</td>
+  <td>Mera presença de grupo autônomo</td>
+  <td>T01, F01, 546–547</td>
+</tr>
+<tr>
+  <td>INC</td>
+  <td>Inclusão e pertencimento</td>
+  <td>Participação, representação, reconhecimento, exclusão, critérios de identidade</td>
+  <td>Presença sem evidência sobre reconhecimento ou acesso</td>
+  <td>T04, F01, 547</td>
+</tr>
+<tr>
+  <td>RED</td>
+  <td>Redes e solidariedade</td>
+  <td>Formação de redes, cooperação, comunicação, articulação e continuidade documentada</td>
+  <td>Coincidência temporal ou espacial</td>
+  <td>T35, F06, 289</td>
+</tr>
+<tr>
+  <td>RAC</td>
+  <td>Raça, etnia e colonialidade</td>
+  <td>Racismo, racialização, reivindicações étnicas e territoriais e hierarquias coloniais</td>
+  <td>Identidade étnico-racial isolada</td>
+  <td>T07, F01, 548</td>
+</tr>
+<tr>
+  <td>CLA</td>
+  <td>Classe e desigualdade</td>
+  <td>Barreiras materiais, relações de classe e desigualdade socioeconômica</td>
+  <td>Diversidade social sem dimensão material demonstrada</td>
+  <td>T06, F01, 548</td>
+</tr>
+<tr>
+  <td>SEX</td>
+  <td>Sexualidade e corpo</td>
+  <td>Lesbianismo, homofobia, aborto, contracepção, direitos sexuais e reprodutivos</td>
+  <td>Saúde genérica sem relação corporal ou sexual demonstrada</td>
+  <td>T34, F06, 289</td>
+</tr>
+<tr>
+  <td>VIO</td>
+  <td>Violência de gênero</td>
+  <td>Denúncias, debates e ações explicitamente relacionados a violência de gênero</td>
+  <td>Repressão genérica sem dimensão de gênero</td>
+  <td>T29, F06, 271</td>
+</tr>
+<tr>
+  <td>DHU</td>
+  <td>Direitos humanos</td>
+  <td>Repressão, impunidade, justiça e reivindicações explicitadas em termos de direitos humanos</td>
+  <td>Classificar toda pauta feminista automaticamente como direitos humanos</td>
+  <td>T36, F06, 289</td>
+</tr>
+<tr>
+  <td>ECO</td>
+  <td>Economia e globalização</td>
+  <td>Neoliberalismo, políticas econômicas e transformações econômicas estruturais</td>
+  <td>Custos individuais sem discussão econômica mais ampla</td>
+  <td>T46, F08, 8</td>
+</tr>
+</tbody>
+</table></div>
+<p>Os códigos AUT, INC e RED correspondem predominantemente às dimensões político-organizativas, enquanto os demais correspondem às dimensões temáticas. A divisão possui caráter heurístico, não constituindo uma separação rígida entre as dimensões analíticas.</p>
+<h2>4. Sujeitos, acontecimentos e vínculos</h2>
+<p>Utilizam-se identificadores estáveis para os registros. Em <code>encontros.csv</code>, distinguem-se os EFLAC dos encontros preparatórios e complementares. As coordenadas geográficas representam aproximadamente as localidades dos acontecimentos, e não os locais exatos de sua realização. A representação cartográfica é compreendida como uma construção situada, em diálogo com Risler e Ares (2013).</p>
+<p>Em <code>redes.csv</code>, preservam-se as denominações e escalas de atuação dos sujeitos coletivos. A condição de coletivo ou organização anfitriã não implica, por si só, sua classificação como rede regional. Em <code>relacoes.csv</code>, os campos <code>origem_id</code> e <code>destino_id</code> identificam os extremos dos vínculos registrados, sem estabelecer uma direção causal. Mantém-se o vocabulário compatível com os materiais consultados, distinguindo-se os seguintes tipos de vínculo:</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+  <th>tipo</th>
+  <th>Critério</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>presenca</td>
+  <td>Participação explicitamente identificada pela fonte; não confundir menção com presença</td>
+</tr>
+<tr>
+  <td>constituicao</td>
+  <td>Formação documentada de organização, comissão ou rede</td>
+</tr>
+<tr>
+  <td>catalisador</td>
+  <td>Fonte identifica contribuição de um acontecimento à articulação posterior; não implica causa exclusiva</td>
+</tr>
+<tr>
+  <td>continuidade</td>
+  <td>Edições sucessivas ou desdobramento documentado; sequência isolada não prova continuidade organizativa</td>
+</tr>
+<tr>
+  <td>articulacao_autonoma</td>
+  <td>Ação ou interlocução documentada ligada à organização própria; mera associação temática é contextual</td>
+</tr>
+<tr>
+  <td>organizacao</td>
+  <td>Atuação organizativa ou condição de anfitriã documentada</td>
+</tr>
+<tr>
+  <td>interlocucao</td>
+  <td>Debate ou interação entre sujeitos/espaços identificados, inclusive conflito, sem inferir aliança</td>
+</tr>
+<tr>
+  <td>deliberacao</td>
+  <td>Decisão explicitamente registrada de convocar ou organizar ação posterior</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Status dos vínculos</strong></p>
+<ul>
+<li><code>registrada</code>: vínculo explicitado na fonte.</li>
+<li><code>contextual</code>: associação interpretativa delimitada, sem comprovação de interação direta.</li>
+<li><code>sequencia</code>: ordenação cronológica documentada, sem implicar causalidade.</li>
+</ul>
+<p>As linhas sólidas são reservadas aos vínculos explicitamente registrados nas fontes bibliográficas e documentais. As linhas tracejadas representam os status <code>contextual</code> ou <code>sequencia</code>, acompanhadas de legenda. Os vínculos não são criados apenas para conectar os componentes do grafo. Busca-se registrar também os conflitos e exclusões, sem convertê-los automaticamente em processos de integração.</p>
+<h2>5. Produtos e desdobramentos</h2>
+<p>Utiliza-se uma tipologia própria, empiricamente informada e orientada pela pergunta sobre os resultados não comerciais da integração regional. Classifica-se apenas o que a evidência sustenta, buscando distinguir os debates e as propostas dos produtos efetivamente realizados. Entre os registros que motivaram essa classificação estão as mobilizações e redes descritas por Sternbach et al. (1994, p. 269, 289) e a trajetória organizativa e documental apresentada por ECMIA e CHIRAPAQ (2015). A tipologia não é atribuída a essas autoras ou organizações.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+  <th>Código</th>
+  <th>Tipo</th>
+  <th>Critério</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>PR01</td>
+  <td>Constituição organizativa</td>
+  <td>Formação de rede, comissão ou organização</td>
+</tr>
+<tr>
+  <td>PR02</td>
+  <td>Campanha regional</td>
+  <td>Iniciativa coordenada de mobilização regional</td>
+</tr>
+<tr>
+  <td>PR03</td>
+  <td>Repertório de mobilização</td>
+  <td>Data, estratégia ou prática coletiva formulada</td>
+</tr>
+<tr>
+  <td>PR04</td>
+  <td>Produção documental</td>
+  <td>Declaração, manifesto ou documento coletivo identificável</td>
+</tr>
+<tr>
+  <td>PR05</td>
+  <td>Espaço autônomo de articulação</td>
+  <td>Convocação ou realização de espaço próprio</td>
+</tr>
+<tr>
+  <td>PR06</td>
+  <td>Produção e circulação de conhecimento</td>
+  <td>Material, intercâmbio ou circulação efetivamente documentados; debate genérico não basta</td>
+</tr>
+<tr>
+  <td>PR07</td>
+  <td>Construção de agenda compartilhada</td>
+  <td>Reivindicações coletivamente formuladas; mera busca de consenso não basta</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Estágios dos produtos</strong></p>
+<ul>
+<li><code>proposto</code>: formulação de uma proposta.</li>
+<li><code>deliberado</code>: decisão coletiva documentada.</li>
+<li><code>realizado</code>: concretização documentada.</li>
+<li><code>continuado</code>: desdobramento posterior comprovado.</li>
+</ul>
+<p>Registra-se o estágio demonstrado pela evidência, sem inferir os demais. Um mesmo produto pode apresentar etapas documentadas em datas diferentes, sem que isso implique sua contagem como produtos distintos. O reconhecimento institucional posterior também não comprova uma relação de causalidade.</p>
+<p>A representação cronológica dos desdobramentos indica o estágio, as fontes e as ressalvas de cada registro.</p>
+<h2>6. Dicionário das bases</h2>
+<p>Os arquivos CSV organizam as diferentes unidades de registro da pesquisa. Os identificadores permitem relacionar acontecimentos, sujeitos, evidências e fontes, preservando a rastreabilidade dos dados.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+  <th>Arquivo</th>
+  <th>Variáveis e função</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><code>encontros.csv</code></td>
+  <td><code>id</code>, <code>nome</code>, <code>ano</code>, <code>local</code>, <code>pais</code>, <code>latitude</code>, <code>longitude</code>, <code>tipo</code>, <code>contexto</code> (descrição documental), <code>interpretacao</code> (leitura analítica), <code>fonte_id</code>, <code>paginas</code>.</td>
+</tr>
+<tr>
+  <td><code>agendas.csv</code></td>
+  <td><code>id</code>, <code>encontro_id</code>, <code>categoria</code> (denominação completa), <code>tema</code>, <code>evidencia</code> (paráfrase documental), <code>fonte_id</code>, <code>paginas</code>.</td>
+</tr>
+<tr>
+  <td><code>redes.csv</code></td>
+  <td><code>id</code>, <code>nome</code>, <code>tipo</code>, <code>abrangencia</code>, <code>descricao</code>, <code>fonte_id</code>, <code>paginas</code>, <code>nota</code>.</td>
+</tr>
+<tr>
+  <td><code>relacoes.csv</code></td>
+  <td><code>id</code>, <code>origem_id</code>, <code>destino_id</code>, <code>tipo</code>, <code>evidencia</code>, <code>fonte_id</code>, <code>paginas</code>, <code>status</code>.</td>
+</tr>
+<tr>
+  <td><code>fontes.csv</code></td>
+  <td><code>id</code>, <code>referencia</code>, <code>arquivo</code> (nome local ou URL limpa), <code>funcao</code>.</td>
+</tr>
+<tr>
+  <td><code>acervo.csv</code></td>
+  <td><code>id</code>, <code>encontro_id</code>, <code>titulo</code>, <code>ano</code>, <code>autor</code>, <code>acervo</code>, <code>url</code>, <code>licenca</code>, <code>arquivo</code>, <code>pagina_pdf</code>, <code>status</code> (reprodução local ou link).</td>
+</tr>
+<tr>
+  <td><code>desdobramentos.csv</code></td>
+  <td><code>id</code>, <code>produto_id</code> (identificador comum às etapas do mesmo produto), <code>encontro_id</code>, <code>tipo</code>, <code>nome</code>, <code>ano</code>, <code>descricao</code>, <code>status</code>, <code>evidencia</code>, <code>fonte_id</code>, <code>paginas</code>, <code>nota</code>.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Os códigos abreviados apresentados neste documento constituem chaves conceituais e não substituem automaticamente as denominações utilizadas nos arquivos CSV. Quando um registro mobiliza mais de uma fonte, seus identificadores são separados por ponto e vírgula e as páginas são indicadas por fonte. Para documentos digitais sem paginação, indica-se a seção ou o parágrafo identificável, sempre que possível.</p>
+<p>Os identificadores são únicos e as referências cruzadas devem corresponder a registros existentes. A manutenção do histórico de alterações permite preservar a rastreabilidade das revisões, sem renumerar os registros anteriores.</p>
+<h2>7. Limites e publicação</h2>
+<p>O atlas <em>Quem integra a América Latina? Uma cartografia feminista e decolonial da integração regional desde abaixo</em> não representa a totalidade dos movimentos, tampouco comprova a existência de uma única rede integrada. A cobertura da pesquisa depende das fontes disponíveis. Considera-se a natureza dessas fontes — documentos contemporâneos aos acontecimentos, memórias retrospectivas e pesquisas históricas — na interpretação das evidências.</p>
+<p>A perspectiva crítica e decolonial constitui uma orientação interpretativa, mas não substitui a fundamentação documental dos acontecimentos, vínculos e produtos representados. As evidências e as respectivas referências às fontes originais devem ser conferidas pela pesquisadora antes de serem consideradas validadas.</p>
+<p>Fotografias e documentos incorporados ao atlas devem apresentar crédito, procedência e condições de reprodução compatíveis com sua publicação.</p>
+<h2>8. Declaração de uso de inteligência artificial</h2>
+<p>Na elaboração deste atlas, utilizou-se inteligência artificial generativa (ChatGPT, da OpenAI) como ferramenta de apoio à programação, à construção da interface digital, à organização e sistematização das bases de dados e à revisão textual e metodológica. A ferramenta também auxiliou na formulação de propostas de categorização e na identificação de materiais complementares. A delimitação do objeto, as escolhas teóricas e metodológicas, a leitura e interpretação crítica dos materiais e a condução da análise são de responsabilidade da pesquisadora, que avaliou e discutiu as sugestões apresentadas ao longo do processo. O uso da ferramenta não substitui a consulta às fontes originais, e a validação das evidências permanece sob responsabilidade da pesquisadora.</p>
+<h2>Referências</h2>
+<p>As referências abaixo fundamentam as escolhas metodológicas ou correspondem às fontes empíricas citadas neste documento. Os identificadores F01–F12 remetem ao arquivo <code>fontes.csv</code>.</p>
+<ul>
+<li>ALVAREZ, Sonia E. et al. Encontrando os feminismos latino-americanos e caribenhos. Revista Estudos Feministas, v. 11, n. 2, p. 541–575, 2003. (F01)</li>
+<li>COMISSÃO ORGANIZADORA DO V EFLAC. V Encuentro Feminista Latinoamericano y del Caribe: San Bernardo, Argentina, nov. 1990. Agesta-Ramos, 1991. Disponível em: https://generounmdp.org/archivo-feminismos-mdp/material_archivo/v-encuentro-feminista-latinoamericano-y-del-caribe/ (F12)</li>
+<li>CORTÊS, Iáris Ramalho. VIII Encontro Feminista da América Latina e Caribe. Jornal Fêmea, Brasília, ano VII, n. 83, p. 8, dez. 1999. (F08)</li>
+<li>DE CICCO, Gabby. Mujeres afrodescendientes organizándose en América Latina. AWID, 12 set. 2014. Entrevista com Vicenta Camusso Pintos. https://www.awid.org/es/noticias-y-an%C3%A1lisis/mujeres-afrodescendientes-organizandose-en-america-latina.</li>
+<li>ECMIA; CHIRAPAQ. Del silencio a la palabra: trayectoria del Enlace Continental de Mujeres Indígenas de las Américas – ECMIA, 1993–2013. Lima, 2015. (F07)</li>
+<li>GÓMEZ GARCÍA, Fausto E. La recepción del lesbianismo político en la ciudad de México entre las décadas de los setenta y ochenta del siglo XX. Historia Mexicana, v. 75, n. 3, p. 1397–1434, 2026. https://doi.org/10.24201/hm.v75i3.5136.</li>
+<li>OBERTI, Alejandra; FERREIRA, Gleidiane de Sousa; KIEFER, Renata. Los encuentros feministas en América Latina: historicidad y conexiones sobre la autonomía feminista (1980–2025). História Revista, v. 30, n. 2, p. 23–51, 2025. (F02)</li>
+<li>ORGANISMO INTERNACIONAL DE JUVENTUD PARA IBEROAMÉRICA. Día Internacional de la Mujer Afro-Latinoamérica, Afro-Caribeña, y de la Diáspora. 2019. https://oij.org/dia-internacional-de-la-mujer-afro-latinoamerica-afro-caribena-y-de-la-diaspora/. (F11)</li>
+<li>OYĚWÙMÍ, Oyèrónkẹ́. Conceptualizing gender: the Eurocentric foundations of feminist concepts and the challenge of African epistemologies. JENdA: A Journal of Culture and African Women Studies, v. 2, n. 1, 2002. Disponível em: https://www.africaknowledgeproject.org/index.php/jenda/article/view/68.</li>
+<li>RISLER, Julia; ARES, Pablo. Manual de mapeo colectivo. Buenos Aires: Tinta Limón, 2013. (F03)</li>
+<li>STERNBACH, Nancy Saporta et al. Feministas na América Latina: de Bogotá a San Bernardo. Estudos Feministas, v. 2, n. 2, p. 255–295, 1994. (F06)</li>
+<li>ZIBECHI, Raúl. Movimentos sociais na América Latina: o mundo outro em movimento. Rio de Janeiro: Consequência, 2020. (F04)</li>
+</ul>
+<h3>Acervos visuais</h3>
+<p><a href="https://repositorio.archivolamorada.cl/index.php/informationobject/browse?page=1&amp;ancestor=1908&amp;topLod=0&amp;view=card&amp;onlyMedia=1&amp;sort=alphabetic&amp;sortDir=asc">Archivo La Morada — IV EFLAC</a> e <a href="https://repositorio.archivolamorada.cl/index.php/informationobject/browse?page=1&amp;ancestor=2933&amp;topLod=0&amp;view=card&amp;onlyMedia=1&amp;sort=alphabetic&amp;sortDir=asc">V EFLAC</a>. As fotografias selecionadas de La Morada integram a versão local para conferência; a reprodução pública depende da confirmação dos créditos e das condições de uso.</p>
+<p><em>Última atualização: 2 de dezembro de 2026.</em></p>
+<p><a href="codebook.md" download>Baixar livro de códigos (Markdown)</a></p></main><footer>Quem integra a América Latina? · Pesquisa exploratória · Localizações aproximadas e evidências em revisão.</footer><script></script></html><script id="atlas-pacote-final-script">
+(function(){
+  const page = (location.pathname.split('/').pop() || 'index.html');
+  function compactArchive(){
+    const panel = document.getElementById('ficha');
+    if(!panel) return;
+    panel.querySelectorAll('.archive').forEach(sec=>{
+      if(sec.dataset.enhanced === '1') return;
+      sec.dataset.enhanced = '1';
+      sec.classList.add('compact-archive');
+      const h = sec.querySelector('h3');
+      if(h && h.textContent !== 'Materiais visuais') h.textContent = 'Materiais visuais';
+      const figs = [...sec.querySelectorAll('figure')];
+      if(figs.length){
+        const grid = document.createElement('div');
+        grid.className = 'archive-thumbs';
+        figs.forEach(fig=>{
+          const cap = fig.querySelector('figcaption')?.textContent?.trim() || '';
+          const link = fig.querySelector('a');
+          if(link && cap) link.title = cap;
+          grid.appendChild(fig);
+        });
+        sec.appendChild(grid);
+      }
+    });
+  }
+  if(page === 'mapa.html'){
+    const panel = document.getElementById('ficha');
+    if(panel){
+      compactArchive();
+      new MutationObserver(compactArchive).observe(panel,{childList:true});
+    }
+  }
+})();
+</script>

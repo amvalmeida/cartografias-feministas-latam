@@ -10,5 +10,10 @@ L08,R06,E07,articulacao_autonoma,Coletivo citado no contexto da articulação au
 L09,R07,E07,articulacao_autonoma,Coletivo citado no contexto da articulação autonomista.,F02,37,contextual
 L10,R08,A02,organizacao,Organização anfitriã do encontro.,F07,"48, 55",registrada
 L11,R09,A02,organizacao,Organização anfitriã do encontro.,F07,"48, 55",registrada
-L12,R10,E05,constituicao,Formação registrada no encontro.,F06,289,registrada
-L13,R11,E05,constituicao,Formação registrada no encontro.,F06,289,registrada
+L12,R10,E05,interlocucao,Proposta de formação da coordenadora registrada na declaração.,F12,93,registrada
+L13,R11,E05,interlocucao,Reuniões e proposta de criação de rede de saúde mental; não comprova constituição.,F12,97–98,registrada
+L14,E03,A04,deliberacao,"Proposta de jornada lésbica autônoma em Bertioga, posteriormente realizada em Cuernavaca.",F10,1426,registrada
+L15,A04,E04,continuidade,O encontro de Cuernavaca antecedeu o IV EFLAC em Taxco; não implica causalidade.,F10,1426,sequencia
+L16,E05,A05,deliberacao,Participantes negras decidiram organizar encontro regional próprio em 1992.,F09,Relato sobre San Bernardo,registrada
+L17,R02,A05,constituicao,Síntese institucional associa a formação da rede ao encontro de 1992.,F11,Texto integral,registrada
+L18,R01,A04,constituicao,Alvarez situa a formação da rede em encontro anterior a Taxco; Gómez García identifica o encontro próprio em Cuernavaca.,F01;F10,F01: 549; F10: 1426,registrada

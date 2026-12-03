@@ -8,11 +8,9 @@ T06,E03,Classe e desigualdade,Taxa de inscrição,Mulheres sem recursos solicita
 T07,E03,"Raça, etnia e colonialidade",Racismo e agenda,Militantes negras criticaram a posição secundária de raça e classe na agenda.,F01,548
 T08,E03,Inclusão e pertencimento,Definição da agenda,Questionamento da participação de mulheres negras e pobres na elaboração da agenda.,F01,548
 T09,E04,Inclusão e pertencimento,Históricas e populares,Controvérsia sobre quem pode reivindicar a identidade feminista.,F02,32–33
-T10,E04,Classe e desigualdade,Participação popular,Participação ampliada de mulheres populares e centro-americanas.,F01,548
+T10,E04,Inclusão e pertencimento,Participação popular,Participação ampliada de mulheres populares e centro-americanas.,F01,548
 T11,E05,Redes e solidariedade,Redes intrarregionais,"Presença de redes formais de mulheres negras, lésbicas e saúde reprodutiva.",F01,549
-T12,E05,Sexualidade e corpo,Direitos reprodutivos,Presença de rede voltada à defesa de saúde e direitos reprodutivos.,F01,549
-T13,E05,"Raça, etnia e colonialidade",Organização indígena,Grupo de trabalho indígena contestou comemorações da chegada de Colombo e propôs 11 de outubro como dia das mulheres indígenas.,F01,565
-T14,E05,Autonomia,Diversidade institucional,Presença simultânea de grupos autônomos e participantes de arenas institucionais.,F01,549
+T13,E05,"Raça, etnia e colonialidade",Organização indígena,Grupo de trabalho indígena contestou comemorações da chegada de Colombo e propôs 11 de outubro como dia das mulheres indígenas.,F01;F12,F01: 565; F12: 87
 T15,E06,Autonomia,Financiamento e Beijing,Divergências sobre participação na conferência e financiamento externo.,F01,553–554
 T16,E06,Inclusão e pertencimento,Representação,Questionamentos sobre escolha da coordenação regional do fórum de ONGs.,F01,553–554
 T17,E07,Autonomia,Autônomas e institucionalizadas,"Polarização e terceira posição ni las unas, ni las otras.",F01,557–558
@@ -20,7 +18,6 @@ T18,E07,Redes e solidariedade,Continuidade do diálogo,Participantes buscaram ev
 T19,E08,"Raça, etnia e colonialidade",Racismo e língua,Exclusões raciais e linguísticas e baixa presença indígena.,F01,565–566
 T20,E08,Inclusão e pertencimento,Diversidade,Discussões sobre desigualdades entre participantes e sobre ausências.,F01,"558, 565–566"
 T21,E08,Redes e solidariedade,Alianças,Busca de valores e objetivos comuns para alianças regionais.,F01,"542, 558"
-T22,E08,Autonomia,Renegociação,Retomada e renegociação de conflitos anteriores.,F01,558
 T23,A01,Inclusão e pertencimento,Autorrepresentação indígena,Contestação da indicação de conselheira não escolhida pelas mulheres indígenas.,F01,565
 T24,A01,Autonomia,Espaço próprio,Decisão de convocar encontro próprio para deliberar sobre Beijing.,F01,565
 T25,A02,Redes e solidariedade,Rede continental indígena,Constituição da Coordinadora Continental de Mujeres Indígenas.,F01,565
@@ -29,19 +26,22 @@ T27,A03,Redes e solidariedade,Continuidade continental,Segundo encontro continen
 T28,E01,Violência de gênero,25 de novembro,Participantes definiram 25 de novembro como data de mobilização contra a violência contra as mulheres.,F06,269
 T29,E02,Violência de gênero,Oficina sobre violência,Violência contra mulheres foi tema de oficina sobre patriarcado.,F06,271
 T30,E02,Classe e desigualdade,Barreiras materiais,"Baixa representação de indígenas, trabalhadoras e centro-americanas; a taxa de inscrição é apontada como possível fator.",F06,271
-T31,E02,"Raça, etnia e colonialidade",Representação indígena,As autoras registram baixa representação visível de mulheres indígenas.,F06,271
+T31,E02,Inclusão e pertencimento,Representação indígena,As autoras registram baixa representação visível de mulheres indígenas.,F06,271
 T32,E02,Inclusão e pertencimento,Hierarquias do conhecimento,Participantes questionaram formato acadêmico e hierárquico das oficinas.,F06,271
-T33,E05,Sexualidade e corpo,Campanha pelo aborto,Comissão de mobilização defendeu aborto legal e contracepção segura e definiu 28 de setembro como data regional de mobilização.,F06,289
-T34,E05,Sexualidade e corpo,Homofobia,Sessões discutiram homofobia entre feministas e planejamento de encontro lésbico regional.,F06,289
-T35,E05,Redes e solidariedade,Rede de saúde mental,Cerca de 40 entidades de saúde mental formaram uma rede.,F06,289
+T33,E05,Sexualidade e corpo,Campanha pelo aborto,Declaração defende o direito ao aborto e propõe coordenadora e data regional de mobilização.,F06;F12,F06: 289; F12: 92–93
+T34,E05,Sexualidade e corpo,Homofobia,Sessões discutiram homofobia entre feministas e planejamento de encontro lésbico regional.,F06;F12,"F06: 289; F12: 34, 89"
+T35,E05,Redes e solidariedade,Proposta de rede de saúde mental,Reuniões no encontro resultaram em proposta de criação de rede regional de saúde mental.,F06;F12,F06: 289; F12: 97–98
 T36,E05,Direitos humanos,Campanhas contra impunidade,Organizações argentinas de direitos humanos promoveram debates e solicitaram apoio a campanhas contra perdão aos militares.,F06,289
 T37,A01,"Raça, etnia e colonialidade",Direitos territoriais,Documento indígena anexado ao documento oficial apresentou especificidades e reivindicações relativas à terra e ao território.,F07,54
-T38,A01,Violência de gênero,Violência e direitos humanos,"Fórum discutiu vulnerabilidades e propostas relativas à violência, paz e direitos humanos.",F07,54
-T39,A02,"Raça, etnia e colonialidade",Declaração do Sol,Encontro elaborou declaração própria a ser levada a Beijing.,F07,"48, 55, 69"
-T40,A02,Redes e solidariedade,Articulação prévia,Memória institucional situa início do processo em 1993 e oficinas regionais entre 1993 e 1995.,F07,48
-T41,A03,Inclusão e pertencimento,Diversidade e identidade,Segundo encontro teve como tema avançar na diversidade e construir identidade; elaborou Declaração de México Tenochtitlan.,F07,69
+T41,A03,Inclusão e pertencimento,Diversidade e identidade,Segundo encontro teve como tema avançar na diversidade e construir identidade.,F07,69
 T42,E08,Violência de gênero,Violência e discriminação,Relato contemporâneo registra debates sobre violência e discriminação contra mulheres.,F08,8
 T43,E08,Sexualidade e corpo,Aborto e lesbianismo,"Relato registra debates sobre aborto, saúde e lesbianismo.",F08,8
 T44,E08,Inclusão e pertencimento,Juventudes,Houve espaços de discussão do feminismo com grupos de jovens.,F08,8
 T45,E08,Redes e solidariedade,Comunicação feminista,Debates sobre comunicação entre feministas e acesso à grande mídia.,F08,8
 T46,E08,Economia e globalização,Globalização,"Globalização foi tema de intenso debate, com posições divergentes.",F08,8
+T47,E05,Autonomia,Espaços próprios de mulheres negras,Participantes negras reivindicaram espaços e voz próprios e decidiram organizar encontro regional.,F09,Relato sobre San Bernardo
+T48,A04,Autonomia,Jornada lésbica autônoma,Realização de jornada própria após proposta apresentada em Bertioga.,F10,1426
+T49,A05,Redes e solidariedade,Articulação regional de mulheres negras,Participantes reuniram-se para intercâmbio e ação conjunta.,F09,Relato sobre Santo Domingo
+T50,E05,Autonomia,Autonomia das organizações de mulheres,"Oficina debate autonomia, dupla militância e participação em partidos e outros espaços políticos.",F12,32–33
+T51,E05,Economia e globalização,Políticas de ajuste e trabalho,Oficina discute efeitos das políticas de ajuste sobre as trabalhadoras e propõe formas de organização.,F12,73
+T52,E05,"Raça, etnia e colonialidade",Mulheres negras e racismo,Oficinas discutem racismo no movimento e reconhecimento das experiências de mulheres negras.,F12,"22, 61"
